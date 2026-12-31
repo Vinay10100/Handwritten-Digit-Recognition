@@ -4,13 +4,12 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-streamlit = "*"
-tensorflow = "*"
-matplotlib = "*"
-streamlit-drawable-canvas = "*"
-matplotlip = "*"
+streamlit = "==1.68.0"
+tensorflow = "==2.20.0"
+numpy = "==2.2.6"
+streamlit-drawable-canvas = "==0.9.3"
 
 [dev-packages]
 
 [requires]
-python_version = "3.9"
+python_version = "3.12"
